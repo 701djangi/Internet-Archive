@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.env.example
+.git/
+.idea/
+.vscode/
+privacy-for-gdocs.txt
+privacy.html
+internet-arxiv-botpic.png
